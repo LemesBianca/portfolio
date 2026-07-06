@@ -11,14 +11,15 @@ export default function About() {
 
         <div className="space-y-3">
           <p className="text-zinc-400">
-            Hi! I'm Bianca, an early-career Full Stack Developer
-            transitioning into the technology industry.
+            Hi! I'm Bianca, a Digital Games student and Full-Stack Developer 
+            passionate about building both interactive games and modern web applications.
           </p>
 
           <p className="text-zinc-400">
-            I enjoy building web applications, solving problems,
-            and learning new technologies while creating software
-            that delivers real-world impact.
+            I enjoy designing gameplay systems, developing full-stack software, and 
+            solving technical challenges through clean, scalable solutions. Whether 
+            I'm creating a game in Unity or building a web platform with React and TypeScript, 
+            I'm always focused on delivering engaging user experiences while continuously learning new technologies.
           </p>
         </div>
 
