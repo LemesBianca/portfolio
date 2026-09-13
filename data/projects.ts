@@ -46,6 +46,29 @@ export const projects = [
     ],
   },
 
+    {
+    slug: "tiny-universe",
+
+    title: "Tiny Universe",
+
+    href: "/tiny-universe",
+
+    type: "In Development",
+
+    description:
+      "Web-based puzzle game developed with Unity, featuring interactive gameplay, animations and audio.",
+
+    image: "/tiny-universe/Capa.png",
+
+    technologies: [
+      "Unity",
+      "C#",
+      "Aseprite",
+      "Photoshop",
+      "Git",
+    ],
+  },
+
   {
     slug: "gapa",
 

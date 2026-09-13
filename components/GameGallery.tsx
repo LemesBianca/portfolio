@@ -50,7 +50,7 @@ export default function GameGallery({
                     className="
             absolute left-3 top-1/2 -translate-y-1/2 z-20
             w-12 h-12 rounded-full border border-black/30
-            backdrop-blur-sm text-black flex items-center justify-center"
+            backdrop-blur-sm bg-white/30 text-black flex items-center justify-center"
                 >
                     ←
                 </button>
@@ -60,7 +60,7 @@ export default function GameGallery({
                     className="
             absolute right-3 top-1/2 -translate-y-1/2 z-20
             w-12 h-12 rounded-full border border-black/30
-            backdrop-blur-sm text-black flex items-center justify-center"
+            backdrop-blur-sm bg-white/30 text-black flex items-center justify-center"
                 >
                     →
                 </button>
