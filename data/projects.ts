@@ -1,28 +1,5 @@
 export const projects = [
 
-  {
-    slug: "paw-rescue",
-
-    title: "Paw Rescue",
-
-    href: "/paw-rescue",
-
-    type: "In Development",
-
-    description:
-      "Game developed with Godot Engine, featuring 2D graphics, animations and interactive gameplay.",
-
-    image: "/paw-rescue/pr00.png",
-
-    technologies: [
-      "Godot",
-      "GDScript",
-      "Aseprite",
-      "Photoshop",
-      "Git",
-    ],
-  },
-
     {
     slug: "cats-adventure",
 
@@ -53,10 +30,10 @@ export const projects = [
 
     href: "/tiny-universe",
 
-    type: "In Development",
+    type: "Release Candidate",
 
     description:
-      "Web-based puzzle game developed with Unity, featuring interactive gameplay, animations and audio.",
+      "A 2D merge puzzle game developed with Unity and C#, featuring cascading merges, special powers, constellation-based progression, unlockable levels and an endless mode.",
 
     image: "/tiny-universe/Capa.png",
 
@@ -65,10 +42,56 @@ export const projects = [
       "C#",
       "Aseprite",
       "Photoshop",
-      "Git",
+      "Vibe coding",
     ],
   },
 
+  {
+    slug: "isle-adventure",
+
+    title: "Isle Adventure",
+
+    href: "/isle-adventure",
+
+    type: "In Development",
+
+    description:
+        "A 2D island adventure game where players fight monsters, collect and sell resources, and rebuild villages through interconnected inventory, economy and progression systems.",
+    
+        image: "/isle-adventure/IsleAdventureCapa.png",
+
+    technologies: [
+        "Unity",
+        "C#",
+        "Aseprite",
+        "Photoshop",
+        "Git",
+    ],
+  },
+
+  {
+    slug: "paw-rescue",
+
+    title: "Paw Rescue",
+
+    href: "/paw-rescue",
+
+    type: "Prototype",
+
+    description:
+      "Game developed with Godot Engine, featuring 2D graphics, animations and interactive gameplay.",
+
+    image: "/paw-rescue/pr00.png",
+
+    technologies: [
+      "Godot",
+      "GDScript",
+      "Aseprite",
+      "Photoshop",
+      "Git",
+    ],
+  },
+/*
   {
     slug: "gapa",
 
@@ -137,4 +160,5 @@ export const projects = [
       "Vercel",
     ],
   },
+*/ 
 ];

@@ -1,44 +1,37 @@
+
 export default function Skills() {
   return (
     <section className="py-5 px-8">
-
-
-      <div className="grid md:grid-cols-4 gap-6">
-        <div className="bg-white text-black rounded-3xl p-8">
-          <h3 className="text-2xl font-semibold mt-2">
-            Front-end
-          </h3>
-
-          <p className="text-zinc-400 mt-3">
-            React / Next.js / TypeScript / Tailwind
-          </p>
-        </div>
-
-        <div className="bg-white text-black rounded-3xl p-8">
-          <h3 className="text-2xl font-semibold mt-2">
-            Backend
-          </h3>
-
-          <p className="text-zinc-400 mt-3">
-            Node.js / Prisma / PostgreSQL / REST APIs / Supabase
-          </p>
-        </div>
+      <div className="grid md:grid-cols-3 gap-6">
         <div className="bg-white text-black rounded-3xl p-8">
           <h3 className="text-2xl font-semibold mt-2">
             Game Development
           </h3>
 
-          <p className="text-zinc-400 mt-3">
-            Unity / C# / Gameplay Programming / Game Design
+          <p className="text-zinc-500 mt-3">
+            Unity / C# / 2D Game Development / Gameplay Programming
           </p>
         </div>
+
         <div className="bg-white text-black rounded-3xl p-8">
           <h3 className="text-2xl font-semibold mt-2">
-            Tools
+            Gameplay Systems
           </h3>
 
-          <p className="text-zinc-400 mt-3">
-            Git / GitHub / Vercel / Figma
+          <p className="text-zinc-500 mt-3">
+            Game Mechanics / Game Logic / Inventory Systems /
+            Progression Systems / Enemy AI / Combat Systems
+          </p>
+        </div>
+
+        <div className="bg-white text-black rounded-3xl p-8">
+          <h3 className="text-2xl font-semibold mt-2">
+            2D Art & Animation
+          </h3>
+
+          <p className="text-zinc-500 mt-3">
+            Pixel Art / Aseprite / Photoshop / 2D Animation /
+            Sprite Design
           </p>
         </div>
       </div>

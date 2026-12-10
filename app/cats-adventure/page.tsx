@@ -1,5 +1,4 @@
 import InfoCard from "@/components/InfoCard";
-import ProjectGallery from "@/components/ProjectGallery";
 import GameGallery from "@/components/GameGallery";
 
 export default function CatsAdventurePage() {
@@ -13,19 +12,6 @@ export default function CatsAdventurePage() {
         "Debugging",
         "Game Feel"
     ];
-
-    const Challenges = [
-        "Boss Battles",
-        "Quest System",
-        "Multiple Levels",
-        "Improved Art & Animation",
-        "Gameplay Polish",
-        "Main Menu & Settings",
-        "Save System",
-        "NPC interactions",
-        "Player Skins"
-    ];
-
 
     return (
         <main className="min-h-screen bg-black text-white p-4 md:p-8">
@@ -100,7 +86,7 @@ export default function CatsAdventurePage() {
                     </div>
                 </div>
 
-                <div className="grid md:grid-cols-2 gap-10 items-center">
+                <div className="grid md:grid-cols-2 gap-10 items-center ">
                     <div className="order-1">
                         <GameGallery
                             images={[
@@ -380,7 +366,7 @@ export default function CatsAdventurePage() {
                     <h2
                         className="absolute -top-6 left-1/2 -translate-x-1/2 bg-black px-6 text-4xl"
                     >
-                        What I Learned
+                        Implementation summary
                     </h2>
 
                     <div className="grid md:grid-cols-7 gap-6 mt-8">
@@ -391,171 +377,6 @@ export default function CatsAdventurePage() {
                         ))}
                     </div>
                 </div>
-                <div className="flex justify-end mt-10">
-                    <div className="max-w-3xl">
-                        <h2 className="text-7xl font-light mb-8 text-right">
-                            Challenges
-                        </h2>
-
-                        <p className="text-right text-zinc-300">
-                            Balancing the large number of player states while keeping
-                            animation transitions responsive was one of the biggest challenges.
-                            Organizing movement and combat behaviours into separate states
-                            made the system easier to expand.
-                        </p>
-                    </div>
-                </div>
-
-
-                <section className="py-16 px-8">
-                    <h2 className="text-5xl font-bold mb-12">
-                        Roadmap
-                    </h2>
-                    <div className="space-y-8">
-                        <div className="grid md:grid-cols-2 gap-4 border-b border-zinc-800 pb-3 pt-3">
-                            <div>
-                                <h3 className="font-semibold">
-                                    Boss Battles
-                                </h3>
-                            </div>
-
-                            <div className="text-zinc-400">
-                                Unique boss encounters with distinct attack patterns and gameplay mechanics.
-                            </div>
-                        </div>
-                    </div>
-                    <div className="space-y-8">
-                        <div className="grid md:grid-cols-2 gap-4 border-b border-zinc-800 pb-3 pt-3">
-                            <div>
-                                <h3 className="font-semibold">
-                                    Quest System
-                                </h3>
-                            </div>
-
-                            <div className="text-zinc-400">
-                                Objectives and progression system to guide exploration and player advancement.
-                            </div>
-                        </div>
-                    </div>
-                    <div className="space-y-8">
-                        <div className="grid md:grid-cols-2 gap-4 border-b border-zinc-800 pb-3 pt-3">
-                            <div>
-                                <h3 className="font-semibold">
-                                    Multiple Levels
-                                </h3>
-                            </div>
-
-                            <div className="text-zinc-400">
-                                Additional handcrafted areas featuring unique layouts, enemies and challenges.
-                            </div>
-                        </div>
-                    </div>
-                    <div className="space-y-8">
-                        <div className="grid md:grid-cols-2 gap-4 border-b border-zinc-800 pb-3 pt-3">
-                            <div>
-                                <h3 className="font-semibold">
-                                    Improved Art & Animation
-                                </h3>
-                            </div>
-
-                            <div className="text-zinc-400">
-                                Expanded environment art, character animations and visual polish for a richer experience.
-                            </div>
-                        </div>
-                    </div>
-                    <div className="space-y-8">
-                        <div className="grid md:grid-cols-2 gap-4 border-b border-zinc-800 pb-3 pt-3">
-                            <div>
-                                <h3 className="font-semibold">
-                                    Gameplay Polish
-                                </h3>
-                            </div>
-
-                            <div className="text-zinc-400">
-                                Combat balancing, smoother controls, visual feedback and overall player experience improvements.
-                            </div>
-                        </div>
-                    </div>
-                    <div className="space-y-8">
-                        <div className="grid md:grid-cols-2 gap-4 border-b border-zinc-800 pb-3 pt-3">
-                            <div>
-                                <h3 className="font-semibold">
-                                    Main Menu & Settings
-                                </h3>
-                            </div>
-
-                            <div className="text-zinc-400">
-                                Complete menu flow including settings, pause menu and game management screens.
-                            </div>
-                        </div>
-                    </div>
-                    <div className="space-y-8">
-                        <div className="grid md:grid-cols-2 gap-4 border-b border-zinc-800 pb-3 pt-3">
-                            <div>
-                                <h3 className="font-semibold">
-                                    Save System
-                                </h3>
-                            </div>
-
-                            <div className="text-zinc-400">
-                                Persistent save/load system to track player progress across sessions.
-                            </div>
-                        </div>
-                    </div>
-                    <div className="space-y-8">
-                        <div className="grid md:grid-cols-2 gap-4 border-b border-zinc-800 pb-3 pt-3">
-                            <div>
-                                <h3 className="font-semibold">
-                                    NPC Interactions
-                                </h3>
-                            </div>
-
-                            <div className="text-zinc-400">
-                                Rescuable NPCs with interactive dialogue and gameplay progression.
-                            </div>
-                        </div>
-                    </div>
-                    <div className="space-y-8">
-                        <div className="grid md:grid-cols-2 gap-4 border-b border-zinc-800 pb-3 pt-3">
-                            <div>
-                                <h3 className="font-semibold">
-                                    Player Skins
-                                </h3>
-                            </div>
-
-                            <div className="text-zinc-400">
-                                Unlockable character appearances with cosmetic customization options.
-                            </div>
-                        </div>
-                    </div>
-                    <div className="space-y-8">
-                        <div className="grid md:grid-cols-2 gap-4 border-b border-zinc-800 pb-3 pt-3">
-                            <div>
-                                <h3 className="font-semibold">
-                                    Audio Improvements
-                                </h3>
-                            </div>
-
-                            <div className="text-zinc-400">
-                                Expanded sound effects, ambient audio and background music to enhance immersion.
-                            </div>
-                        </div>
-                    </div>
-                    <div className="space-y-8">
-                        <div className="grid md:grid-cols-2 gap-4 border-b border-zinc-800 pb-3 pt-3">
-                            <div>
-                                <h3 className="font-semibold">
-                                    Performance Optimization
-                                </h3>
-                            </div>
-
-                            <div className="text-zinc-400">
-                                Code optimization and gameplay improvements for smoother performance and scalability.
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
             </div>
         </main >
     );

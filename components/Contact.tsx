@@ -1,7 +1,7 @@
 export default function Contact() {
   return (
-    <section className="py-1 px-8">
-      <div className="flex flex-wrap justify-center gap-20 md:gap-20">
+    <section className="py-1 px-8" style={{ marginTop: "25px" }}>
+      <div className="grid grid-cols-4 md:grid-cols-4 justify-center gap-10 md:gap-10 text-center">
 
         <a 
           href="https://github.com/LemesBianca"
